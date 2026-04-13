@@ -1,4 +1,4 @@
-# CDS524 Team Project: Credit Card Fraud Detection (Full Package)
+# Credit Card Fraud Detection
 
 This project is based on a public credit card transactions dataset (`creditcard.csv`) and includes:
 
